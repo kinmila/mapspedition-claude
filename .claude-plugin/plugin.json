@@ -1,0 +1,16 @@
+{
+  "name": "mapspedition",
+  "version": "1.0.0",
+  "description": "Plan private trips, discover local stories and save linked places, routes and events on a shared map.",
+  "author": {
+    "name": "Serhii Turkov",
+    "url": "https://turkov.ch"
+  },
+  "homepage": "https://mapspedition.com",
+  "keywords": [
+    "travel",
+    "maps",
+    "itineraries",
+    "events"
+  ]
+}

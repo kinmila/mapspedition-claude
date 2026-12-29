@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mapspedition": {
+      "type": "http",
+      "url": "https://mapspedition.com/mcp"
+    }
+  }
+}
