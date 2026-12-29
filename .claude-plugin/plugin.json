@@ -1,6 +1,6 @@
 {
   "name": "mapspedition",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Plan private trips, discover local stories and save linked places, routes and events on a shared map.",
   "author": {
     "name": "Serhii Turkov",
@@ -14,5 +14,9 @@
     "events"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://mapspedition.com/privacy"
+  "privacyPolicyUrl": "https://mapspedition.com/privacy",
+  "supportUrl": "https://mapspedition.com/support",
+  "repository": "https://github.com/kinmila/mapspedition-claude",
+  "documentationUrl": "https://github.com/kinmila/mapspedition-claude/blob/main/README.md",
+  "termsOfServiceUrl": "https://mapspedition.com/terms"
 }
